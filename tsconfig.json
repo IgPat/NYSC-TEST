@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "CommonJS",
+    "lib": ["ESNext", "DOM"],
+    "rootDir": "./", // [CHANGED] removed outDir:"dist" — Playwright handles TS transpilation internally; the dist/ folder was never produced or needed
+    "strict": true,
+    "moduleResolution": "node",
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "skipLibCheck": true,
+    "types": ["@playwright/test", "node"]
+  },
+  "include": ["src", "tests", "playwright.config.ts"]
+}

@@ -1,0 +1,153 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - img "Bank of Industry Logo" [ref=e7]
+        - generic [ref=e8]:
+          - link "Dashboard" [ref=e9] [cursor=pointer]:
+            - /url: /super-admin
+            - img [ref=e10]
+            - paragraph [ref=e13]: Dashboard
+          - link "Candidates" [ref=e14] [cursor=pointer]:
+            - /url: /super-admin/candidates
+            - img [ref=e15]
+            - paragraph [ref=e18]: Candidates
+          - link "Clients" [ref=e19] [cursor=pointer]:
+            - /url: /super-admin/clients
+            - img [ref=e20]
+            - paragraph [ref=e23]: Clients
+      - generic [ref=e24]:
+        - link "Notifications 337" [ref=e25] [cursor=pointer]:
+          - /url: /super-admin/notifications
+          - generic [ref=e26]:
+            - img [ref=e27]
+            - paragraph [ref=e29]: Notifications
+          - paragraph [ref=e31]: "337"
+        - generic [ref=e32]:
+          - generic [ref=e33]:
+            - img [ref=e35]
+            - generic [ref=e38]:
+              - paragraph [ref=e39]: Patrick Ighodalo
+              - paragraph [ref=e40]: mrigpat10@gmail.com
+          - button "Log out" [ref=e41] [cursor=pointer]:
+            - img [ref=e43]
+            - text: Log out
+    - generic [ref=e47]:
+      - generic [ref=e48]:
+        - navigation "breadcrumb" [ref=e49]:
+          - list [ref=e50]:
+            - listitem [ref=e51]:
+              - link "Candidates" [ref=e52] [cursor=pointer]:
+                - /url: /super-admin/candidates
+              - text: ">"
+            - listitem [ref=e53]:
+              - generic [ref=e54]: vetting
+        - generic [ref=e55]:
+          - button "Copy Link" [ref=e56] [cursor=pointer]:
+            - img [ref=e58]
+            - paragraph [ref=e61]: Copy Link
+          - button "Edit Program" [ref=e62] [cursor=pointer]:
+            - img [ref=e63]
+            - paragraph [ref=e66]: Edit Program
+      - generic [ref=e68]:
+        - generic [ref=e70]:
+          - button "Scroll left" [ref=e71] [cursor=pointer]:
+            - img [ref=e72]
+          - button "1 Nomination Nomination" [ref=e76] [cursor=pointer]:
+            - generic [ref=e77]:
+              - generic [ref=e78]:
+                - paragraph [ref=e80]: "1"
+                - paragraph [ref=e81]: Nomination
+              - img [ref=e83]
+            - img "Nomination" [ref=e87]
+            - generic:
+              - paragraph
+          - button "2 Enumeration Enumeration" [ref=e89] [cursor=pointer]:
+            - generic [ref=e90]:
+              - generic [ref=e91]:
+                - paragraph [ref=e93]: "2"
+                - paragraph [ref=e94]: Enumeration
+              - img [ref=e96]
+            - img "Enumeration" [ref=e100]
+            - generic:
+              - paragraph
+          - button "3 Verification Verification" [ref=e102] [cursor=pointer]:
+            - generic [ref=e103]:
+              - generic [ref=e104]:
+                - paragraph [ref=e106]: "3"
+                - paragraph [ref=e107]: Verification
+              - img [ref=e109]
+            - img "Verification" [ref=e113]
+            - generic:
+              - paragraph
+          - button "4 Vetting Vetting" [active] [ref=e115] [cursor=pointer]:
+            - generic [ref=e116]:
+              - generic [ref=e117]:
+                - paragraph [ref=e119]: "4"
+                - paragraph [ref=e120]: Vetting
+              - img [ref=e122]
+            - img "Vetting" [ref=e126]
+            - generic:
+              - paragraph
+          - button "5 Whitelisting Whitelisting" [ref=e128] [cursor=pointer]:
+            - generic [ref=e129]:
+              - generic [ref=e130]:
+                - paragraph [ref=e132]: "5"
+                - paragraph [ref=e133]: Whitelisting
+              - img [ref=e135]
+            - img "Whitelisting" [ref=e139]
+            - generic:
+              - paragraph
+          - button "6 Disbursement Disbursement" [ref=e141] [cursor=pointer]:
+            - generic [ref=e142]:
+              - generic [ref=e143]:
+                - paragraph [ref=e145]: "6"
+                - paragraph [ref=e146]: Disbursement
+              - img [ref=e148]
+            - img "Disbursement" [ref=e152]
+            - generic:
+              - paragraph
+          - button "Scroll right" [ref=e153] [cursor=pointer]:
+            - img [ref=e154]
+        - generic [ref=e158]:
+          - tablist [ref=e159]:
+            - tab "Recommended" [selected] [ref=e160] [cursor=pointer]:
+              - generic [ref=e161]: Recommended
+            - tab "Rejected" [ref=e162] [cursor=pointer]:
+              - generic [ref=e163]: Rejected
+            - tab "Approved" [ref=e164] [cursor=pointer]:
+              - generic [ref=e165]: Approved
+          - tabpanel "Recommended" [ref=e167]:
+            - generic [ref=e168]:
+              - generic [ref=e170]:
+                - generic [ref=e171]:
+                  - button "Filter" [ref=e172] [cursor=pointer]:
+                    - generic: Filter
+                    - img [ref=e174]
+                  - combobox [ref=e178]
+                  - combobox [ref=e180]
+                  - generic [ref=e181]:
+                    - generic:
+                      - img
+                    - textbox "Search" [ref=e182]
+                - generic [ref=e183]:
+                  - button [ref=e184] [cursor=pointer]:
+                    - img [ref=e185]
+                  - button "Export Data" [ref=e188] [cursor=pointer]:
+                    - img [ref=e190]
+                    - text: Export Data
+              - generic [ref=e193]:
+                - paragraph [ref=e194]: No data available
+                - button "Refresh" [ref=e195] [cursor=pointer]
+  - alert [ref=e196]
+  - generic:
+    - region "Notifications-top"
+    - region "Notifications-top-left"
+    - region "Notifications-top-right"
+    - region "Notifications-bottom-left"
+    - region "Notifications-bottom"
+    - region "Notifications-bottom-right"
+```

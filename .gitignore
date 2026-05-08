@@ -1,0 +1,11 @@
+node_modules
+
+# Playwright report folders
+test-results/
+html-report/
+
+# npm package locks
+yarn.lock
+
+# VS Code settings
+.vscode/
